@@ -1,0 +1,16 @@
+build/
+dist/
+*.vpk
+*.self
+*.velf
+eboot.bin
+param.sfo
+__pycache__/
+
+.vs/
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
